@@ -355,7 +355,7 @@
 </section>
 
 </main>
-<footer style="margin-top:6px">AI 算力情报站 · v0.9 — 数据核实至 2026-12-22（底层口径更新：真武M890 / 深算三号 / 思元590 / 昆仑芯P800 按用户提供的 FP8 算力重算 TPP，官方核查进行中，结论见下次更新）；所有「估」/「待核实」项将在官方数据发布后持续更新（每月 1 日 / 15 日自动巡检）。</footer>
+<footer style="margin-top:6px">AI 算力情报站 · v1.0 — 数据核实至 2026-12-22；独立核查结论（12-22）：真武M890 722T / 深算三号 0.64P / 思元590 0.64P / 昆仑芯P800 0.56P 四项 FP8 口径均无官方来源，唯一站得住的准官方口径为深算三号 BW1100 FP8 708 TFLOPS（曙光整机反推），两个 0.64P 与昇腾 910B 流传值疑似错配；图上四点暂按用户提供口径绘制并已标注核查状态，后续以官方披露为准。所有「估」/「待核实」项持续更新（每月 1 日 / 15 日自动巡检）。</footer>
 </div>
 
 <script>
@@ -365,15 +365,15 @@ var CHIPS = [
   {name:"NVIDIA VR200（Vera Rubin）", vendor:"NVIDIA · Vera Rubin（2026 量产）", policy:"denial", rows:[["NVFP4 推理","50 PF（官方口径）"],["FP8 / INT8（估）","≈25P / ≈25000 TOPS"],["显存","HBM4 288GB · 19.2TB/s（11 月修订口径）"],["功耗","2300W（TDP）"],["TPP / PD（估）","≈200000 / ≈233（均超本图坐标上限，图内为右上角示意锚点）"]]},
   {name:"NVIDIA B200 SXM", vendor:"NVIDIA · Blackwell", policy:"denial", rows:[["INT8 稠密","4500 TOPS"],["显存","HBM3e 192GB · 8TB/s"],["功耗","1000W"],["TPP / PD","36000 / 42.0"]]},
   {name:"华为昇腾 960", vendor:"华为 · 昇腾（规划 2027Q4）", policy:"cna", rows:[["FP8 / FP4","2P / 4P"],["INT8（估）","≈2000 TOPS（与 FP8 同速率）"],["显存","HBM 288GB · 9.6TB/s"],["TPP / PD（估）","≈16000 / ≈20"]]},
-  {name:"阿里 真武M890", vendor:"阿里巴巴 · 平头哥（2026 商用）", policy:"cnx", rows:[["FP8（用户提供口径）","722 TFLOPS"],["INT8（估）","≈722 TOPS（与 FP8 同速率）"],["显存","144GB（M890P）/ 96GB（M890L）"],["片间互联","ICN 800GB/s · 64 卡全带宽"],["TPP / PD（估）","5776 / ≈5.8（die 面积未公布按估，处 .a/.b 分界）"]]},
+  {name:"阿里 真武M890", vendor:"阿里巴巴 · 平头哥（2026 商用）", policy:"cnx", rows:[["FP8（用户口径）","722 TFLOPS · 核查：查无官方依据"],["官方口径","仅列精度支持（FP32/BF16/FP16/FP8/FP4），不公布算力数值；性能定性「810E 的 3 倍」"],["非官方口径","媒体转述 FP16≈0.6P；渠道稿 FP16 415T / FP8 830T（未证实，显存与官方矛盾）"],["显存","144GB（M890P）/ 96GB（M890L）· 官方"],["片间互联","ICN 800GB/s · 64 卡全带宽 · 官方"],["TPP / PD（按用户 FP8 口径）","5776 / ≈5.8（die 未公布按估，处 .a/.b 分界）"]]},
   {name:"AMD MI325X", vendor:"AMD · CDNA 3（点名型号）", policy:"casebycase", rows:[["INT8 稠密","≈2607 TOPS"],["显存","HBM3e 256GB · 6.0TB/s"],["TPP / PD","≈20856 / 22.1"]]},
   {name:"寒武纪 思元690", vendor:"寒武纪（2026 量产）", policy:"cna", rows:[["INT8 稠密","≈2400 TOPS"],["显存","HBM3 196GB · ≈3.35TB/s"],["封装","双die Chiplet"],["TPP / PD","≈19200 / ≈27.4"]]},
   {name:"NVIDIA H100 / H200", vendor:"NVIDIA · Hopper", policy:"casebycase", rows:[["INT8 稠密（含稀疏）","1979（3958）TOPS"],["— H100 显存","HBM3 80GB · 3.35TB/s"],["— H200 显存","HBM3e 141GB · 4.8TB/s"],["功耗","700W"],["TPP / PD","15832 / 19.4"]]},
   {name:"华为昇腾 950PR/DT", vendor:"华为 · 昇腾（2026 已量产交付）", policy:"cna", rows:[["FP8 / FP4","1P / 2P"],["INT8（估）","≈1000 TOPS（与 FP8 同速率）"],["950PR 显存","HiBL 1.0 · 144GB · 4TB/s"],["950DT 显存","HiZQ 2.0 · 128GB · 1.6TB/s"],["状态","2026 已量产交付"],["TPP / PD（估）","≈8000 / ≈11.4（die 面积未公布按估）"]]},
-  {name:"百度 昆仑芯P800", vendor:"百度 · 昆仑芯（第三代）", policy:"cnx", rows:[["FP8（用户提供口径）","560 TFLOPS（0.56P）"],["FP16（此前口径）","≈345 TFLOPS"],["INT8","此前报 1280 / 512 TOPS 两口径，与 FP8 560T 不一致，待核实"],["显存","96GB HBM · ≈2.4TB/s（口径不一）"],["TPP / PD（估）","4480 / ≈7.9（die 面积未公布按估）"]]},
-  {name:"海光 深算三号", vendor:"海光信息 · DCU（已量产）", policy:"cnx", rows:[["FP8（用户提供口径）","640 TFLOPS（0.64P；此前曙光口径 708）"],["FP16","≈320 TFLOPS"],["INT8（估）","≈640 TOPS（与 FP8 同速率）"],["显存","144GB HBM · 2.4TB/s"],["互联","HSL 448GB/s P2P"],["TPP / PD（估）","5120 / ≈5.4（die 未公布按估，PD 未达 .a 门槛 5.92）"]]},
+  {name:"百度 昆仑芯P800", vendor:"百度 · 昆仑芯（第三代）", policy:"cnx", rows:[["FP8（用户口径）","560 TFLOPS · 核查：查无官方依据"],["官方口径","仅定性表述（显存优于同类 20-50%、支持 8bit 推理），无任何算力数值"],["流传口径","INT8 ≈1280 TOPS / FP16 ≈345 TFLOPS（媒体转述）→ FP8 应为 1280 或 640，与 560 不符"],["显存","96GB HBM · ≈2.4TB/s（媒体口径）"],["TPP / PD（按用户 FP8 口径）","4480 / ≈7.9（die 未公布按估）"]]},
+  {name:"海光 深算三号", vendor:"海光信息 · DCU（已量产）", policy:"cnx", rows:[["FP8（用户口径）","640 TFLOPS · 核查：有出入，疑错配"],["准官方口径","BW1100：FP8 708T / FP16 354T（曙光 scaleX40 整机 28P÷40 卡反推）；BW1000 不支持 FP8"],["交叉验证","海光 12-14 深算四号公告称吞吐为三号 440%+ → 反推三号 ≈0.72P FP8，不支持 0.64P"],["显存","144GB HBM · 2.4TB/s"],["互联","HSL 448GB/s P2P"],["TPP / PD（按用户 FP8 口径）","5120 / ≈5.4（die 未公布按估，PD 未达 .a 门槛 5.92）"]]},
   {name:"华为昇腾 910C", vendor:"华为 · 昇腾", policy:"cna", rows:[["FP16 / INT8","800 TFLOPS / ≈1600 TOPS"],["显存","HBM 128GB · 3.2TB/s"],["功耗","350W"],["TPP / PD","12800 / 9.6"]]},
-  {name:"寒武纪 思元590", vendor:"寒武纪 · 思元系列", policy:"cna", rows:[["FP8（用户提供口径）","640 TFLOPS（0.64P）"],["INT8","官方曾报 1024 TOPS，与 FP8 640T 口径不一致，待核实"],["显存","HBM2e/HBM3 64GB · ≈1.8TB/s"],["封装","双 die Chiplet"],["TPP / PD（按 FP8 口径）","5120 / ≈9.1（die 未公布按估）"]]},
+  {name:"寒武纪 思元590", vendor:"寒武纪 · 思元系列", policy:"cna", rows:[["FP8（用户口径）","640 TFLOPS · 核查：查无官方依据"],["流传口径","INT8 512 TOPS / FP16 256T / FP8 512T（媒体·大摩转述，寒武纪无官方参数表）"],["口径冲突","另有 INT8 1024 TOPS 流传口径，与 512/640 均不一致"],["显存","64GB / 80GB / 96GB 各机构口径不一，无官方值"],["TPP / PD（按用户 FP8 口径）","5120 / ≈9.1（die 未公布按估）"]]},
   {name:"NVIDIA RTX 5090（参考）", vendor:"NVIDIA · 消费级", policy:"usb", rows:[["INT8 稠密（估）","≈838 TOPS"],["FP4（含稀疏）","3352 AI TOPS（官方）"],["显存","GDDR7 32GB · 1.79TB/s"],["功耗","575W"],["TPP / PD（估）","≈6700 / ≈8.9（die ≈750mm²）"]]},
   {name:"NVIDIA RTX PRO 5500", vendor:"NVIDIA · Blackwell 专业卡（2026-09 发布）", policy:"usb", rows:[["INT8 稠密（估）","≈838 TOPS（与 RTX 5090 同为 GB202 规模）"],["FP4（含稀疏）","≈3352 AI TOPS"],["显存","GDDR7 ECC 84GB · 1.398TB/s（官方）"],["功耗","600W（官方）"],["TPP / PD（估）","≈6700 / ≈8.9"]]},
   {name:"华为昇腾 910B", vendor:"华为 · 昇腾", policy:"cna", rows:[["FP16 / INT8","320 TFLOPS / 640 TOPS"],["die 面积","≈665.6mm²"],["显存","HBM2e 64GB · 400GB/s"],["功耗","320W"],["TPP / PD","5120 / 7.69"]]},
