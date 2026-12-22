@@ -61,7 +61,7 @@
 <div class="wrap">
 <header>
   <h1>AI 算力情报站</h1>
-  <p>美国 EAR 3A090 芯片管制 · 前沿大模型跑分 · 超节点系统对比 — 数据核实至 2026-12-15（多源交叉，估算项已标注）</p>
+  <p>美国 EAR 3A090 芯片管制 · 前沿大模型跑分 · 超节点系统对比 — 数据核实至 2026-12-22（多源交叉，估算项已标注）</p>
   <nav>
     <button class="on" data-tab="t1">芯片管制分布图</button>
     <button data-tab="t2">大模型跑分榜</button>
@@ -74,7 +74,7 @@
 <section id="t1" class="on">
   <div class="card">
     <h2>美国 EAR 3A090 算力出口管制框架 · 主流 AI 芯片 TPP–PD 分布</h2>
-    <div class="sub">纵轴 TPP（<span class="def" data-tip="TPP：Total Processing Performance = 2 × MacTOPS × 操作位长（各处理单元求和）。INT8 口径即「INT8 稠密算力 × 8」。">×10¹² ops/s，对数</span>）· 横轴 PD（<span class="def" data-tip="PD：Performance Density = TPP ÷ 芯片面积（mm²）。BIS 2023.10 引入，封堵「小芯片拼大算力」。">TOPS/mm²，对数</span>）。深红 = 推定拒绝（TPP≥21K 或 DRAM≥6.5TB/s）；浅红 = 逐案审查（2026-01-15 新政）；黄 = 3A090.b。悬停芯片查看详情。</div>
+    <div class="sub">纵轴 TPP（<span class="def" data-tip="TPP：Total Processing Performance = 2 × MacTOPS × 操作位长（各处理单元求和）。INT8 口径即「INT8 稠密算力 × 8」。">×10¹² ops/s，对数</span>）· 横轴 PD（<span class="def" data-tip="PD：Performance Density = TPP ÷ 芯片面积（mm²）。BIS 2023.10 引入，封堵「小芯片拼大算力」。">TOPS/mm²，对数</span>）。<b>深红 = 禁止区</b>（推定拒绝：TPP≥21K 或 总DRAM带宽≥6.5TB/s）；<b>浅红 = 需许可证</b>（逐案审查，2026-01-15 新政）；<b>黄 = 3A090.b 管控区</b>（TPP 1600–4800 且 PD 1.6–5.92）。分区名称标注于纵轴左侧图外；每个芯片点位下方标注 TPP 数值。悬停芯片查看详情。</div>
     <div class="chartwrap">
     <svg viewBox="0 0 680 640" xmlns="http://www.w3.org/2000/svg" style="font-family:system-ui,sans-serif">
       <text x="40" y="24" font-size="14" font-weight="500" fill="#2C2C2A">EAR 3A090 框架 · 主流 AI 芯片 TPP–PD 分布</text>
@@ -104,77 +104,87 @@
       <text x="68" y="540" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">1K</text><text x="68" y="467.8" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">2K</text><text x="68" y="395.5" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">4K</text><text x="68" y="323.3" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">8K</text><text x="68" y="251.0" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">16K</text><text x="68" y="178.8" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">32K</text><text x="68" y="106.6" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">64K</text><text x="68" y="60" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="middle">100K</text>
       <text x="75" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">1</text><text x="160" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">2</text><text x="245" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">4</text><text x="330" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">8</text><text x="415" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">16</text><text x="500" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">32</text><text x="585" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">64</text><text x="640" y="556" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="middle">100</text>
       <rect x="75" y="60" width="565" height="480" fill="none" stroke="#888780" stroke-width="0.5"/>
-      <text x="430" y="80" font-size="12" font-weight="500" fill="#791F1F" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">推定拒绝区</text>
-      <text x="430" y="96" font-size="11" fill="#791F1F" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">TPP≥21000，或 总DRAM带宽≥6500GB/s</text>
-      <text x="180" y="260" font-size="12" font-weight="500" fill="#A32D2D" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">可逐案审查区</text>
-      <text x="180" y="276" font-size="11" fill="#791F1F" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">TPP&lt;21000 且 总DRAM带宽&lt;6500GB/s</text>
-      <text x="225" y="393" font-size="12" font-weight="500" fill="#854F0B" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">3A090.b 管控区</text>
-      <text x="225" y="409" font-size="11" fill="#633806" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">TPP 1600–4800 且 PD 1.6–5.92</text>
+      <text x="12" y="141" transform="rotate(-90 12 141)" font-size="10.5" font-weight="500" fill="#791F1F" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">深红：禁止区</text>
+      <text x="26" y="300" transform="rotate(-90 26 300)" font-size="10.5" font-weight="500" fill="#A32D2D" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">浅红：需许可证</text>
+      <text x="40" y="434" transform="rotate(-90 40 434)" font-size="10.5" font-weight="500" fill="#854F0B" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">黄色：3A090.b管控区</text>
+      <line x1="132.6" y1="44" x2="293.1" y2="44" stroke="#444441" stroke-width="1.2"/><line x1="132.6" y1="40" x2="132.6" y2="48" stroke="#444441" stroke-width="1.2"/><line x1="293.1" y1="40" x2="293.1" y2="48" stroke="#444441" stroke-width="1.2"/>
+      <text x="212.8" y="38" font-size="10.5" fill="#444441" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">高算力低密度</text>
+      <line x1="217.7" y1="54" x2="293.1" y2="54" stroke="#444441" stroke-width="1.2"/><line x1="217.7" y1="50" x2="217.7" y2="58" stroke="#444441" stroke-width="1.2"/><line x1="293.1" y1="50" x2="293.1" y2="58" stroke="#444441" stroke-width="1.2"/>
+      <text x="300" y="54" font-size="10.5" fill="#444441" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">低算力高密度</text>
       <text x="103" y="516" font-size="11" fill="#888780" text-anchor="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">3A090 参数范围外</text>
       <circle cx="595.9" cy="113.3" r="8" fill="none" stroke="#A32D2D" stroke-width="0.7" stroke-dasharray="3 2"/>
       <circle data-idx="0" cx="595.9" cy="113.3" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="595.9" y1="113.3" x2="590" y2="90" stroke="#999" stroke-width="0.5"/><text x="585" y="80" font-size="11" fill="#27500A" text-anchor="middle" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">B300</text>
+      <line x1="595.9" y1="113.3" x2="566" y2="98" stroke="#999" stroke-width="0.5"/><text x="562" y="96" font-size="11" fill="#27500A" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">B300</text>
+      <text x="562" y="107" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">60000</text>
+      <circle data-idx="2" cx="624" cy="72" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="624" y1="72" x2="636" y2="61" stroke="#888780" stroke-width="0.7" stroke-dasharray="3 2"/>
+      <text x="616" y="66" font-size="11" fill="#27500A" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">VR200（超轴）</text>
+      <text x="616" y="77" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈200000</text>
       <circle data-idx="1" cx="571.1" cy="129.8" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
       <line x1="571.1" y1="129.8" x2="596" y2="130" stroke="#999" stroke-width="0.5"/><text x="600" y="130" font-size="11" fill="#791F1F" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾970（规划）</text>
-      <circle cx="554.9" cy="155.5" r="8" fill="none" stroke="#A32D2D" stroke-width="0.7" stroke-dasharray="3 2"/>
-      <circle data-idx="2" cx="554.9" cy="155.5" r="4.5" fill="#378ADD" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="554.9" y1="155.5" x2="594" y2="156" stroke="#999" stroke-width="0.5"/><text x="600" y="156" font-size="11" fill="#0C447C" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">MI355X</text>
+      <text x="600" y="141" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈51200</text>
       <circle cx="533.5" cy="166.6" r="8" fill="none" stroke="#A32D2D" stroke-width="0.7" stroke-dasharray="3 2"/>
       <circle data-idx="3" cx="533.5" cy="166.6" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5" class="chip"/>
       <line x1="533.5" y1="166.6" x2="526" y2="184" stroke="#999" stroke-width="0.5"/><text x="524" y="190" font-size="11" fill="#27500A" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">B200</text>
-      <circle cx="502.5" cy="192.7" r="8" fill="none" stroke="#A32D2D" stroke-width="0.7" stroke-dasharray="3 2"/>
-      <circle data-idx="4" cx="502.5" cy="192.7" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="502.5" y1="192.7" x2="496" y2="202" stroke="#999" stroke-width="0.5"/><text x="490" y="206" font-size="11" fill="#27500A" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">B100</text>
-      <circle data-idx="5" cx="497" cy="206" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <text x="524" y="201" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">36000</text>
+      <circle data-idx="4" cx="497" cy="206" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
       <line x1="497" y1="206" x2="507" y2="213" stroke="#999" stroke-width="0.5"/><text x="512" y="218" font-size="11" fill="#791F1F" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾960（规划）</text>
-      <circle data-idx="6" cx="454.7" cy="223.4" r="4.5" fill="#378ADD" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="454.7" y1="223.4" x2="445" y2="221" stroke="#999" stroke-width="0.5"/><text x="440" y="220" font-size="11" fill="#0C447C" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">MI300X</text>
-      <circle data-idx="19" cx="442" cy="232" r="4.5" fill="#378ADD" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="442" y1="232" x2="443" y2="238" stroke="#999" stroke-width="0.5"/><text x="440" y="240" font-size="11" fill="#0C447C" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">MI325X</text>
+      <text x="512" y="229" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈25600</text>
+      <circle data-idx="5" cx="464.7" cy="208.7" r="4.5" fill="#E8590C" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="464.7" y1="208.7" x2="460" y2="203" stroke="#999" stroke-width="0.5"/><text x="458" y="196" font-size="11" fill="#7A3410" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">真武M890</text>
+      <text x="458" y="207" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈24000</text>
+      <circle data-idx="6" cx="442" cy="232" r="4.5" fill="#378ADD" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="442" y1="232" x2="434" y2="228" stroke="#999" stroke-width="0.5"/><text x="430" y="226" font-size="11" fill="#0C447C" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">MI325X</text>
+      <text x="430" y="237" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈20856</text>
       <circle data-idx="7" cx="481.2" cy="232.1" r="4.5" fill="#534AB7" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="481.2" y1="232.1" x2="490" y2="240" stroke="#999" stroke-width="0.5"/><text x="495" y="244" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">思元690</text>
+      <line x1="481.2" y1="232.1" x2="489" y2="242" stroke="#999" stroke-width="0.5"/><text x="493" y="246" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">思元690</text>
+      <text x="493" y="257" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈19200</text>
       <circle data-idx="8" cx="438.8" cy="252" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="438.8" y1="252" x2="432" y2="262" stroke="#999" stroke-width="0.5"/><text x="428" y="266" font-size="11" fill="#27500A" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">H100/H200</text>
-      <circle data-idx="9" cx="459.2" cy="251" r="4.5" fill="#D85A30" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="459.2" y1="251" x2="466" y2="262" stroke="#999" stroke-width="0.5"/><text x="470" y="268" font-size="11" fill="#712B13" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">MTT S5000</text>
-      <circle data-idx="10" cx="441" cy="264" r="4.5" fill="#1D9E75" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="441" y1="264" x2="435" y2="278" stroke="#999" stroke-width="0.5"/><text x="433" y="282" font-size="11" fill="#085041" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">BR200（规划）</text>
-      <circle data-idx="11" cx="428" cy="278" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="428" y1="278" x2="419" y2="296" stroke="#999" stroke-width="0.5"/><text x="415" y="300" font-size="11" fill="#791F1F" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾950PR/DT（已交付）</text>
+      <line x1="438.8" y1="252" x2="426" y2="262" stroke="#999" stroke-width="0.5"/><text x="420" y="266" font-size="11" fill="#27500A" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">H100/H200</text>
+      <text x="420" y="277" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">15832</text>
+      <circle data-idx="9" cx="428" cy="278" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="428" y1="278" x2="436" y2="282" stroke="#999" stroke-width="0.5"/><text x="440" y="284" font-size="11" fill="#791F1F" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾950PR/DT（已交付）</text>
+      <text x="440" y="295" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈12800</text>
+      <circle data-idx="10" cx="429.4" cy="297.3" r="4.5" fill="#2932E1" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="429.4" y1="297.3" x2="437" y2="306" stroke="#999" stroke-width="0.5"/><text x="441" y="310" font-size="11" fill="#1D2B8F" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昆仑芯P800</text>
+      <text x="441" y="321" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈10240</text>
+      <circle data-idx="11" cx="379.7" cy="286.9" r="4.5" fill="#0D9488" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="379.7" y1="286.9" x2="372" y2="297" stroke="#999" stroke-width="0.5"/><text x="368" y="301" font-size="11" fill="#0A5A52" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">深算三号</text>
+      <text x="368" y="312" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈11330</text>
       <circle data-idx="12" cx="352.7" cy="274.3" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="352.7" y1="274.3" x2="343" y2="277" stroke="#999" stroke-width="0.5"/><text x="338" y="278" font-size="11" fill="#791F1F" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾910C</text>
+      <line x1="352.7" y1="274.3" x2="344" y2="276" stroke="#999" stroke-width="0.5"/><text x="338" y="277" font-size="11" fill="#791F1F" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾910C</text>
+      <text x="338" y="288" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">12800</text>
       <circle data-idx="13" cx="403.9" cy="320.9" r="4.5" fill="#534AB7" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="403.9" y1="320.9" x2="412" y2="322" stroke="#999" stroke-width="0.5"/><text x="416" y="323" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">思元590</text>
-      <circle data-idx="14" cx="324.4" cy="320.9" r="4.5" fill="#1D9E75" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="324.4" y1="320.9" x2="317" y2="319" stroke="#999" stroke-width="0.5"/><text x="312" y="318" font-size="11" fill="#085041" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">BR100</text>
-      <circle data-idx="15" cx="325.3" cy="369.8" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="325.3" y1="369.8" x2="333" y2="371" stroke="#999" stroke-width="0.5"/><text x="338" y="372" font-size="11" fill="#791F1F" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾910B</text>
-      <circle data-idx="16" cx="295.6" cy="372.5" r="4" fill="#fff" stroke="#888780" stroke-width="1.5" stroke-dasharray="2 1.5" class="chip"/>
-      <line x1="295.6" y1="372.5" x2="288" y2="370" stroke="#999" stroke-width="0.5"/><text x="283" y="368" font-size="11" fill="#444441" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">A100</text>
-      <circle data-idx="17" cx="291.7" cy="465.4" r="4.5" fill="#D85A30" stroke="#fff" stroke-width="1.5" class="chip"/>
-      <line x1="291.7" y1="465.4" x2="282" y2="468" stroke="#999" stroke-width="0.5"/><text x="278" y="470" font-size="11" fill="#712B13" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">MTT S4000</text>
-      <circle data-idx="18" cx="255" cy="438.7" r="4" fill="#fff" stroke="#888780" stroke-width="1.5" stroke-dasharray="2 1.5" class="chip"/>
-      <line x1="255" y1="438.7" x2="246" y2="442" stroke="#999" stroke-width="0.5"/><text x="242" y="444" font-size="11" fill="#444441" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">RTX4090</text>
-      <circle data-idx="20" cx="206" cy="450" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="403.9" y1="320.9" x2="400" y2="330" stroke="#999" stroke-width="0.5"/><text x="400" y="336" font-size="11" fill="#3C3489" text-anchor="middle" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">思元590</text>
+      <text x="400" y="347" font-size="9.5" fill="#6b6b66" text-anchor="middle" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">8192</text>
+      <circle data-idx="14" cx="339" cy="341.7" r="4" fill="#fff" stroke="#888780" stroke-width="1.5" stroke-dasharray="2 1.5" class="chip"/>
+      <line x1="339" y1="341.7" x2="331" y2="334" stroke="#999" stroke-width="0.5"/><text x="327" y="332" font-size="11" fill="#27500A" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">RTX5090</text>
+      <text x="327" y="343" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈6700</text>
+      <circle data-idx="15" cx="347" cy="341.7" r="4" fill="#fff" stroke="#888780" stroke-width="1.5" stroke-dasharray="2 1.5" class="chip"/>
+      <line x1="347" y1="341.7" x2="355" y2="354" stroke="#999" stroke-width="0.5"/><text x="359" y="360" font-size="11" fill="#27500A" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">PRO5500</text>
+      <text x="359" y="371" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">≈6700</text>
+      <circle data-idx="16" cx="325.3" cy="369.8" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5" class="chip"/>
+      <line x1="325.3" y1="369.8" x2="330" y2="382" stroke="#999" stroke-width="0.5"/><text x="334" y="386" font-size="11" fill="#791F1F" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">昇腾910B</text>
+      <text x="334" y="397" font-size="9.5" fill="#6b6b66" text-anchor="start" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">5120</text>
+      <circle data-idx="17" cx="295.6" cy="372.5" r="4" fill="#fff" stroke="#888780" stroke-width="1.5" stroke-dasharray="2 1.5" class="chip"/>
+      <line x1="295.6" y1="372.5" x2="288" y2="375" stroke="#999" stroke-width="0.5"/><text x="284" y="378" font-size="11" fill="#444441" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">A100</text>
+      <text x="284" y="389" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">4992</text>
+      <circle data-idx="18" cx="206" cy="450" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5" class="chip"/>
       <line x1="206" y1="450" x2="197" y2="456" stroke="#999" stroke-width="0.5"/><text x="192" y="462" font-size="11" fill="#27500A" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2.5px">H20（对华特供）</text>
+      <text x="192" y="473" font-size="9.5" fill="#6b6b66" text-anchor="end" dominant-baseline="middle" style="paint-order:stroke;stroke:#fff;stroke-width:2px">2368</text>
       <text x="357" y="568" font-size="12" fill="#2C2C2A" text-anchor="middle">算力密度 PD（TPP ÷ 芯片面积，TOPS/mm²）· 对数刻度</text>
-      <rect x="40" y="588" width="16" height="12" fill="#F7C1C1" stroke="#E24B4A" stroke-width="0.5"/><text x="62" y="594" font-size="11" fill="#2C2C2A" dominant-baseline="middle">推定拒绝</text>
-      <rect x="150" y="588" width="16" height="12" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.5"/><text x="172" y="594" font-size="11" fill="#2C2C2A" dominant-baseline="middle">逐案审查</text>
-      <rect x="260" y="588" width="16" height="12" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/><text x="282" y="594" font-size="11" fill="#2C2C2A" dominant-baseline="middle">3A090.b</text>
-      <rect x="350" y="588" width="16" height="12" fill="#FBFBF9" stroke="#B4B2A9" stroke-width="0.5"/><text x="372" y="594" font-size="11" fill="#2C2C2A" dominant-baseline="middle">范围外</text>
-      <circle cx="440" cy="594" r="4.5" fill="none" stroke="#A32D2D" stroke-width="0.7" stroke-dasharray="3 2"/><text x="450" y="594" font-size="11" fill="#2C2C2A" dominant-baseline="middle">推定拒绝（美系）</text>
-      <circle cx="44" cy="620" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5"/><text x="54" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">NVIDIA</text>
-      <circle cx="124" cy="620" r="4.5" fill="#378ADD" stroke="#fff" stroke-width="1.5"/><text x="134" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">AMD</text>
-      <circle cx="194" cy="620" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5"/><text x="204" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">华为昇腾</text>
-      <circle cx="274" cy="620" r="4.5" fill="#534AB7" stroke="#fff" stroke-width="1.5"/><text x="284" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">寒武纪</text>
-      <circle cx="344" cy="620" r="4.5" fill="#1D9E75" stroke="#fff" stroke-width="1.5"/><text x="354" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">壁仞</text>
-      <circle cx="414" cy="620" r="4.5" fill="#D85A30" stroke="#fff" stroke-width="1.5"/><text x="424" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">摩尔线程</text>
-      <circle cx="500" cy="620" r="4" fill="#fff" stroke="#888780" stroke-width="1.5" stroke-dasharray="2 1.5"/><text x="510" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">参考/特供点</text>
+      <circle cx="40" cy="620" r="4.5" fill="#639922" stroke="#fff" stroke-width="1.5"/><text x="50" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">NVIDIA</text>
+      <circle cx="112" cy="620" r="4.5" fill="#378ADD" stroke="#fff" stroke-width="1.5"/><text x="122" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">AMD</text>
+      <circle cx="176" cy="620" r="4.5" fill="#A32D2D" stroke="#fff" stroke-width="1.5"/><text x="186" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">华为昇腾</text>
+      <circle cx="252" cy="620" r="4.5" fill="#534AB7" stroke="#fff" stroke-width="1.5"/><text x="262" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">寒武纪</text>
+      <circle cx="322" cy="620" r="4.5" fill="#E8590C" stroke="#fff" stroke-width="1.5"/><text x="332" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">阿里平头哥</text>
+      <circle cx="402" cy="620" r="4.5" fill="#2932E1" stroke="#fff" stroke-width="1.5"/><text x="412" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">百度昆仑芯</text>
+      <circle cx="482" cy="620" r="4.5" fill="#0D9488" stroke="#fff" stroke-width="1.5"/><text x="492" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">海光</text>
+      <circle cx="545" cy="620" r="4" fill="#fff" stroke="#888780" stroke-width="1.5" stroke-dasharray="2 1.5"/><text x="555" y="620" font-size="11" fill="#2C2C2A" dominant-baseline="middle">参考/特供点</text>
     </svg>
     <div id="tip" class="tip"><div class="tip-name"></div><div class="tip-vendor"></div><span class="tip-badge"></span><div class="tip-policy"></div><table class="tip-tab"></table></div>
     </div>
   </div>
-  <footer>口径：TPP = INT8 稠密算力 × 8；PD = TPP ÷ die 面积(mm²)。「对华禁运/逐案审查」仅针对美系芯片；中国芯片标注"参数落入范围"。2026-01-15 新政（FR 2026-00789）。<b>2026-11 重大规则变化（已生效）：</b>BIS 于 11-16 发布临时最终规则《Addressing Remote Access to Advanced Semiconductors》（RIN 0694-AK50），11-19 刊登《联邦公报》当日生效、60 天评论期，并正式废止《AI 扩散规则》。核心三条：①新增 EAR §744.24 远程访问最终用途管制——海外数据中心（含互联机房合计）向总部/最终母公司位于中国（含中国澳门）或 D:5 国家的主体提供合计 TPP &gt;1200 万的算力访问，须事先取得 BIS 许可，存量合同须在生效后 90 天内取证，用途变更须重新授权，纯商业推荐系统可豁免但须提交材料；②对印尼、马来西亚、新加坡、泰国、巴西五国进口先进计算芯片/服务器新增目的地许可（美国总部企业满足报告要求可豁免），BIS 称将对纵容规避国采取进口限制、清单等后果；③收紧前端晶圆厂与封测厂对 3A090.a 项下 16/14nm 及以下逻辑芯片的许可推定——受限地区设计企业须进入「Approved IC Designer」名单方可由第三国代工/封测。规则以「超级智能（SI）」取代「AI」表述，由财政部与白宫 NSC 主导起草（BIS 官方 / Reuters）。中国侧：商务部 11-18 发布最新《两用物项出口管制清单》（10 类物项），外交部/商务部就上述美规表态「强烈不满、坚决反对」，称将采取反制措施；10-16 AI 技术出口管制草案意见征求已于 11-15 结束。上述规则不改变本图 3A090 参数分区，但把管制从「管芯片」延伸到「管算力获取」。<b>2026-12 新增（不改变本图分区）：</b>BIS 于 12-11 向《联邦公报》提交 50 页临时最终规则《关键量子与半导体技术特定管制实施规则》（RIN 0694-AK17），12-15 正式刊登生效、60 天评论期——新增 4 个 ECCN（3A004 大型氦制冷系统、3D008 低温 EDA/Cryo-ECAD、超稳光学谐振腔、3E005 背面供电 BSPD 软件技术），对四类物项实施<b>全球</b>出口许可（不再仅针对中国等特定国家），管制向量子计算硬件与芯片设计/封装工具链上游渗透（BIS 官方 / 清华大学五道口 12-14）。另，12-02~12-07 美国众议院披露英伟达法务长 Teter 闭门证词：阿里巴巴、字节跳动（或含腾讯、百度）曾经英伟达对 H200 销华附加条件提修改意见；Teter 称「不认为」公司做过 H200 在华出货后查核，Fleet Intelligence 追踪系统对 Hopper/H200 效果不佳（Reuters）。此两项均为规则/执法层面动态，不涉及 3A090 TPP–PD 参数阈值。</footer>
 </section>
 
 <section id="t2">
@@ -345,31 +355,29 @@
 </section>
 
 </main>
-<footer style="margin-top:6px">AI 算力情报站 · v0.6 — 数据核实至 2026-12-15；所有「估」/「待核实」项将在官方数据发布后持续更新（每月 1 日 / 15 日自动巡检）。</footer>
+<footer style="margin-top:6px">AI 算力情报站 · v0.7 — 数据核实至 2026-12-22；所有「估」/「待核实」项将在官方数据发布后持续更新（每月 1 日 / 15 日自动巡检）。</footer>
 </div>
 
 <script>
 var CHIPS = [
   {name:"NVIDIA B300 Ultra", vendor:"NVIDIA · Blackwell Ultra", policy:"denial", rows:[["INT8 稠密","≈7500 TOPS"],["FP8 / FP4","≈7.5P / 15P"],["显存","HBM3e 288GB · 8TB/s"],["功耗","1400W"],["TPP / PD","≈60000 / 69.8"]]},
   {name:"华为昇腾 970", vendor:"华为 · 昇腾（规划 2028Q4）", policy:"cna", rows:[["FP8 / FP4","4P / 8P"],["INT8（估）","≈6400 TOPS"],["显存","HBM 288GB · 14.4TB/s"],["TPP / PD","≈51200 / ≈57"]]},
-  {name:"AMD MI355X", vendor:"AMD · CDNA 4", policy:"denial", rows:[["INT8 稠密","≈5000 TOPS"],["显存","HBM3e 288GB · 8TB/s"],["功耗","1400W"],["TPP / PD","≈40000 / ≈50"]]},
+  {name:"NVIDIA VR200（Vera Rubin）", vendor:"NVIDIA · Vera Rubin（2026 量产）", policy:"denial", rows:[["NVFP4 推理","50 PF（官方口径）"],["FP8 / INT8（估）","≈25P / ≈25000 TOPS"],["显存","HBM4 288GB · 19.2TB/s（11 月修订口径）"],["功耗","2300W（TDP）"],["TPP / PD（估）","≈200000 / ≈233（均超本图坐标上限，图内为右上角示意锚点）"]]},
   {name:"NVIDIA B200 SXM", vendor:"NVIDIA · Blackwell", policy:"denial", rows:[["INT8 稠密","4500 TOPS"],["显存","HBM3e 192GB · 8TB/s"],["功耗","1000W"],["TPP / PD","36000 / 42.0"]]},
-  {name:"NVIDIA B100 SXM", vendor:"NVIDIA · Blackwell", policy:"denial", rows:[["INT8 稠密","3500 TOPS"],["显存","HBM3e 192GB · 8TB/s"],["功耗","700W"],["TPP / PD","28000 / 32.6"]]},
   {name:"华为昇腾 960", vendor:"华为 · 昇腾（规划 2027Q4）", policy:"cna", rows:[["FP8 / FP4","2P / 4P"],["INT8（估）","≈3200 TOPS"],["显存","HBM 288GB · 9.6TB/s"],["TPP / PD","≈25600 / ≈32"]]},
-  {name:"AMD MI300X", vendor:"AMD · CDNA 3", policy:"casebycase", rows:[["INT8 稠密","≈2607 TOPS"],["显存","HBM3 192GB · 5.2TB/s"],["功耗","750W"],["TPP / PD","≈20856 / 22.1"]]},
+  {name:"阿里 真武M890", vendor:"阿里巴巴 · 平头哥（2026 商用）", policy:"cna", rows:[["精度","FP32/FP16/BF16/INT8/FP8/FP4/MXFP4"],["显存","144GB（M890P）/ 96GB（M890L）"],["片间互联","ICN 800GB/s · 64 卡全带宽"],["INT8（估）","≈3000 TOPS"],["TPP / PD（估）","≈24000 / ≈24（die 面积未公布，按估）"]]},
+  {name:"AMD MI325X", vendor:"AMD · CDNA 3（点名型号）", policy:"casebycase", rows:[["INT8 稠密","≈2607 TOPS"],["显存","HBM3e 256GB · 6.0TB/s"],["TPP / PD","≈20856 / 22.1"]]},
   {name:"寒武纪 思元690", vendor:"寒武纪（2026 量产）", policy:"cna", rows:[["INT8 稠密","≈2400 TOPS"],["显存","HBM3 196GB · ≈3.35TB/s"],["封装","双die Chiplet"],["TPP / PD","≈19200 / ≈27.4"]]},
   {name:"NVIDIA H100 / H200", vendor:"NVIDIA · Hopper", policy:"casebycase", rows:[["INT8 稠密（含稀疏）","1979（3958）TOPS"],["— H100 显存","HBM3 80GB · 3.35TB/s"],["— H200 显存","HBM3e 141GB · 4.8TB/s"],["功耗","700W"],["TPP / PD","15832 / 19.4"]]},
-  {name:"摩尔线程 MTT S5000", vendor:"摩尔线程 · MUSA", policy:"cna", rows:[["INT8 稠密","2000 TOPS"],["显存","80GB GDDR6 · 1.6TB/s"],["TPP / PD","16000 / ≈22.9"]]},
-  {name:"壁仞 BR200", vendor:"壁仞科技（规划 2026）", policy:"cna", rows:[["INT8（估）","≈2000 TOPS"],["架构","Chiplet"],["TPP / PD","16000 / ≈20"]]},
   {name:"华为昇腾 950PR/DT", vendor:"华为 · 昇腾（2026 已量产交付）", policy:"cna", rows:[["FP8 / FP4","1P / 2P"],["950PR 显存","HiBL 1.0 · 144GB · 4TB/s"],["950DT 显存","HiZQ 2.0 · 128GB · 1.6TB/s"],["状态","2026 已量产交付"],["TPP / PD","≈12800 / ≈18.3"]]},
+  {name:"百度 昆仑芯P800", vendor:"百度 · 昆仑芯（第三代）", policy:"cna", rows:[["INT8","≈1280 TOPS（另有 512 TOPS 口径，取高）"],["FP16","≈345 TFLOPS"],["显存","96GB HBM · ≈2.4TB/s（口径不一）"],["die 面积","未公布"],["TPP / PD（估）","≈10240 / ≈18"]]},
+  {name:"海光 深算三号", vendor:"海光信息 · DCU（已量产）", policy:"cna", rows:[["FP8 / FP16","708 / 354 TFLOPS（曙光官方供给口径）"],["INT8（估）","≈1416 TOPS（按 FP8×2 类比推算）"],["显存","144GB HBM · 2.4TB/s"],["互联","HSL 448GB/s P2P"],["TPP / PD（估）","≈11330 / ≈12"]]},
   {name:"华为昇腾 910C", vendor:"华为 · 昇腾", policy:"cna", rows:[["FP16 / INT8","800 TFLOPS / ≈1600 TOPS"],["显存","HBM 128GB · 3.2TB/s"],["功耗","350W"],["TPP / PD","12800 / 9.6"]]},
   {name:"寒武纪 思元590", vendor:"寒武纪 · 思元系列", policy:"cna", rows:[["INT8 稠密","1024 TOPS"],["显存","HBM2e/HBM3 64GB · ≈1.8TB/s"],["TPP / PD","8192 / ≈14.6"]]},
-  {name:"壁仞 BR100", vendor:"壁仞科技", policy:"cna", rows:[["INT8 稠密（含稀疏）","1024（2048）TOPS"],["die 面积","1074mm² · 7nm"],["显存","HBM2e 64GB · 1.3-1.6TB/s"],["功耗","400W"],["TPP / PD","8192 / 7.63"]]},
+  {name:"NVIDIA RTX 5090（参考）", vendor:"NVIDIA · 消费级", policy:"usb", rows:[["INT8 稠密（估）","≈838 TOPS"],["FP4（含稀疏）","3352 AI TOPS（官方）"],["显存","GDDR7 32GB · 1.79TB/s"],["功耗","575W"],["TPP / PD（估）","≈6700 / ≈8.9（die ≈750mm²）"]]},
+  {name:"NVIDIA RTX PRO 5500", vendor:"NVIDIA · Blackwell 专业卡（2026-09 发布）", policy:"usb", rows:[["INT8 稠密（估）","≈838 TOPS（与 RTX 5090 同为 GB202 规模）"],["FP4（含稀疏）","≈3352 AI TOPS"],["显存","GDDR7 ECC 84GB · 1.398TB/s（官方）"],["功耗","600W（官方）"],["TPP / PD（估）","≈6700 / ≈8.9"]]},
   {name:"华为昇腾 910B", vendor:"华为 · 昇腾", policy:"cna", rows:[["FP16 / INT8","320 TFLOPS / 640 TOPS"],["die 面积","≈665.6mm²"],["显存","HBM2e 64GB · 400GB/s"],["功耗","320W"],["TPP / PD","5120 / 7.69"]]},
   {name:"NVIDIA A100（参考）", vendor:"NVIDIA · Ampere", policy:"casebycase", rows:[["INT8 稠密（含稀疏）","624（1248）TOPS"],["显存","HBM2e 80GB · 2.0TB/s"],["功耗","400W"],["TPP / PD","4992 / 6.04"]]},
-  {name:"摩尔线程 MTT S4000", vendor:"摩尔线程 · MUSA", policy:"cnb", rows:[["INT8 稠密","256 TOPS"],["显存","GDDR6 48GB · 768GB/s"],["TPP / PD","2048 / 5.85"]]},
-  {name:"NVIDIA RTX 4090（参考）", vendor:"NVIDIA · 消费级", policy:"usb", rows:[["INT8 稠密（含稀疏）","330（660）TOPS"],["显存","GDDR6X 24GB · 1.0TB/s"],["功耗","450W"],["TPP / PD","2642 / 4.34"]]},
-  {name:"AMD MI325X", vendor:"AMD · CDNA 3（点名型号）", policy:"casebycase", rows:[["INT8 稠密","≈2607 TOPS"],["显存","HBM3e 256GB · 6.0TB/s"],["TPP / PD","≈20856 / 22.1"]]},
   {name:"NVIDIA H20（对华特供）", vendor:"NVIDIA · Hopper 特供版", policy:"h20", rows:[["INT8 稠密","296 TOPS（压降）"],["显存","HBM3 96GB · 4.0TB/s"],["die 面积","814mm²（SM 禁用）"],["TPP / PD","2368 / 2.91"]]}
 ];
 var BADGE_TEXT = { denial:"3A090.a · 对华推定拒绝", casebycase:"3A090.a · 对华逐案审查", usb:"3A090.b · 对华受限", h20:"3A090 参数范围外", cna:"参数落入 3A090.a 范围", cnb:"参数落入 3A090.b 范围" };
